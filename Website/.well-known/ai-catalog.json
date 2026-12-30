@@ -1,0 +1,22 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "ItsRenjiLabs",
+    "identifier": "did:web:itsrenjilabs.github.io"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:itsrenjilabs.github.io:conduit-unity-mcp:mcp",
+      "type": "application/mcp-server-card+json",
+      "url": "https://itsrenjilabs.github.io/vpm/mcp/conduit-server-card.json",
+      "displayName": "Conduit \u2014 Native Unity & VRChat MCP Server",
+      "description": "Native in-editor Unity & VRChat MCP server with 308 typed tools (zero Python/Node sidecar): UdonSharp, ClientSim, ProBuilder, Shaders, Profiler, Animators, domain-reload survival, built-in file history, and 34 NVIDIA SkillEvaluator Grade A skills.",
+      "representativeQueries": [
+        "control Unity Editor and VRChat SDK with MCP",
+        "create and compile UdonSharp scripts atomically in Unity",
+        "inspect Unity Profiler, shaders, prefabs, and ProBuilder meshes via MCP",
+        "run VRChat Build and Test and ClientSim from Claude Code or Cursor"
+      ]
+    }
+  ]
+}
