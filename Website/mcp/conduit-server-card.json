@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.itsrenjiii/conduit-unity-mcp",
+  "title": "Conduit \u2014 Native Unity & VRChat MCP Server",
+  "version": "1.1.0",
+  "description": "Native in-editor Unity & VRChat MCP server with 308 typed tools, zero Python/Node sidecar, UdonSharp, ClientSim, ProBuilder, Shaders, Profiler, built-in file history, and 34 NVIDIA SkillEvaluator Grade A skills.",
+  "websiteUrl": "https://itsrenjilabs.github.io/vpm/",
+  "repository": {
+    "url": "https://github.com/ItsRenjiii/conduit-unity-mcp",
+    "source": "github"
+  },
+  "license": "GPL-3.0-only",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "http://127.0.0.1:<port>/mcp"
+  }
+}
